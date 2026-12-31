@@ -1,7 +1,7 @@
 {% set name = "micropython" %}
-{% set version = "1.29.0" %}
+{% set version = "1.30.0" %}
 {% set build = 0 %}
-{% set sha256 = "d925a7c664e79a2bdf3dfcb285ba5e2237041cc35a0bd4ee573b6c5711efeca0" %}
+{% set sha256 = "5f84c305971effb112b0588818d3d99bcbbce3f20179ba85f481e50672ae8ff4" %}
 
 package:
   name: {{ name }}
